@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OCR_Test_New</string>
+    <string name="api_base_url">http://192.168.3.6</string>
+</resources>
